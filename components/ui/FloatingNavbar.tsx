@@ -181,7 +181,7 @@ export const FloatingNav = ({
                       <div className="flex items-center gap-4">
                         {/* WhatsApp Button */}
                         <a
-                          href="https://wa.me/919996633422?text=Hi%20Pranav,%20I%20visited%20your%20portfolio."
+                          href="https://wa.me/918800303302?text=Hi%20Pranav,%20I%20visited%20your%20portfolio."
                           target="_blank"
                           rel="noopener noreferrer"
                           className="bg-slate-800 hover:bg-green-600 text-white p-2 rounded-md transition"
@@ -191,7 +191,7 @@ export const FloatingNav = ({
 
                         {/* Call Button */}
                         <a
-                          href="tel:+919996633422"
+                          href="tel:+918800303302"
                           target="_blank"
                           className="bg-slate-800 hover:bg-blue-600 text-white p-2 rounded-md transition"
                         >

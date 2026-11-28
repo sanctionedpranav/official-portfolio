@@ -48,7 +48,7 @@ const FloatingButtons = () => {
 
             {/* Direct Phone Call */}
             <motion.a
-              href="tel:+919996633422"
+              href="tel:+918800303302"
               whileHover={{ scale: 1.04, x: -3 }}
               whileTap={{ scale: 0.96 }}
               className="flex items-center gap-3 px-4 py-2.5 rounded-full bg-[#0b0e27]/85 hover:bg-[#12183d]/95 border border-white/15 hover:border-sky-400/40 text-white text-xs sm:text-sm font-medium shadow-[0_8px_32px_rgba(0,0,0,0.5),inset_0_1px_1px_rgba(255,255,255,0.15)] backdrop-blur-2xl transition-all duration-300 group"
@@ -64,7 +64,7 @@ const FloatingButtons = () => {
 
             {/* WhatsApp Chat */}
             <motion.a
-              href="https://wa.me/919996633422?text=Hi%20Pranav,%20I%20visited%20your%20portfolio%20and%20would%20love%20to%20connect!"
+              href="https://wa.me/918800303302?text=Hi%20Pranav,%20I%20visited%20your%20portfolio%20and%20would%20love%20to%20connect!"
               target="_blank"
               rel="noopener noreferrer"
               whileHover={{ scale: 1.04, x: -3 }}
